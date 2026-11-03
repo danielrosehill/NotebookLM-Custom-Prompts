@@ -1,5 +1,7 @@
 # NotebookLM Custom Prompts
 
+**Write-up:** [My AI prompt libraries, and which one to use](https://blog.danielrosehill.com/posts/ai-prompt-libraries-which-one-to-use-tngfmp/)
+
 ## Motivation
 
 I've spent a decent chunk of my career working in fields where "thought leadership" and report-writing are rife.
